@@ -210,10 +210,10 @@ function gameLoop(){
     const dx=sr.left+sr.width/2-(pr.left+pr.width/2),dy=sr.top+sr.height/2-(pr.top+pr.height/2);
     if(Math.hypot(dx,dy)<40){
       s.el.remove();stars.splice(i,1);score++;$("#score").textContent=score;burstAt(sr.left+sr.width/2,sr.top+sr.height/2);
-      if(score>=50)endGame(true);
+      if(score>=21)endGame(true);
     }else if(s.y>game.clientHeight+40){
       s.el.remove();stars.splice(i,1);misses++;$("#misses").textContent=misses;
-      if(misses>1){endGame(false);return}
+      if(misses>3){endGame(false);return}
     }
   }
   rafId=requestAnimationFrame(gameLoop);
@@ -234,15 +234,15 @@ function endGame(won){
   gameRunning=false;clearInterval(spawnTimer);clearInterval(gameTimer);cancelAnimationFrame(rafId);
   stars.forEach(s=>s.el.remove());stars=[];
   if(won){
-    $("#game-message").textContent="50 stars caught! You did it. ✨";
+    $("#game-message").textContent="21 stars caught! You did it. ✨";
     $("#game-message").style.display="grid";$("#start-game").textContent="Continue →";burstConfetti();
     setTimeout(()=>goToScene(6),1000);
   }else{
-    $("#game-message").textContent=misses>1?"Too many missed stars! The challenge is starting again…":"Time's up! Try the 50-star challenge again.";
+    $("#game-message").textContent=misses>3?"Too many missed stars! The challenge is starting again…":"Time's up! Try the 21-star challenge again.";
     $("#game-message").style.display="grid";$("#start-game").textContent="Start again";
   }
 }
-$("#start-game").onclick=()=>score>=50?goToScene(6):startGame();
+$("#start-game").onclick=()=>score>=21?goToScene(6):startGame();
 
 // QUIZ — interest questions
 let quizIndex=0;
