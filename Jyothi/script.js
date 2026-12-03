@@ -7,7 +7,7 @@ const CONFIG = {
 
   message: `Happiest Birthday Jyothi! 🎂
 On 05-12-2006 a spark risers with great courage and attitude!
-Twenty Three is more than just a number. It is the beginning of another beautiful chapter — full of new places, new memories and big dreams.
+Twenty One is more than just a number. It is the beginning of another beautiful chapter — full of new places, new memories and big dreams.
 I hope you always keep that spark that makes you💥,
 May you laugh loudly, dream fearlessly and find a little magic in ordinary days🌟.
 Some ups and downs may happen, but god always with you💫.
@@ -29,22 +29,22 @@ With lots of happiness and warm wishes💙`,
   // These are interest-style questions. Change the correct answers if needed.
   quiz: [
     {
-      q:"What Nageswari like to do most in free time?",
+      q:"What Jyothi like to do most in free time?",
       answers:["Watching phone 📱","Listening to music 🎧","Watching movies 🎬","Sitting alone 🌙"],
       correct:1
     },
     {
-      q:"What would Nageswari enjoy doing more?",
+      q:"What would Jothi enjoy doing more?",
       answers:["Travelling ✈️","Cooking 🍳","Playing 🎮","Trying something completely new ✨"],
       correct:0
     },
       {
-      q:"What does Nageswari Likes more?",
-      answers:["Cinema🎥","Football⚽","Cricket🏏","All of the above"],
+      q:"What does Jyothi Likes more?",
+      answers:["Watching Reels","Sleeping","Talking with me","All of the above"],
       correct:3
     },
     {
-      q:"Which kind of day sounds most like by Nageswari?",
+      q:"Which kind of day sounds most like by Jyothi?",
       answers:["A peaceful day alone 🌙","A fun day with friends 🫶","An adventure somewhere new 🌍","A cozy movie/music day 🎶"],
       correct:2
     }
