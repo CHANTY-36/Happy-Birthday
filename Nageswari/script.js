@@ -6,7 +6,7 @@ const CONFIG = {
   finalPhoto: "",
 
   message: `Happiest Birthday Nageswari! 🎂
-On 26-09-2004 a spark risers with great courage and attitude!
+On a spark risers with great courage and attitude!
 Twenty Three is more than just a number. It is the beginning of another beautiful chapter — full of new places, new memories and big dreams.
 I hope you always keep that spark that makes you💥,
 May you laugh loudly, dream fearlessly and find a little magic in ordinary days🌟.
