@@ -3,34 +3,7 @@
    name1 = original/full name | name2 = cute/nickname
    ================================================================ */
 
-// Built-in reference SVG data URI for Chapter 3 puzzle (replace with "assets/photos/puzzle.jpg" anytime)
-const REFERENCE_PUZZLE_IMAGE = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(`
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ff6fb1"/>
-      <stop offset="50%" stop-color="#7c3aed"/>
-      <stop offset="100%" stop-color="#1e1b4b"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="42%" r="45%">
-      <stop offset="0%" stop-color="#ffe58f" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#ff6fb1" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="600" height="600" fill="url(#bg)"/>
-  <circle cx="300" cy="250" r="240" fill="url(#glow)"/>
-  <g fill="#fff" opacity="0.85">
-    <circle cx="90" cy="95" r="5"/><circle cx="510" cy="110" r="6"/>
-    <circle cx="140" cy="490" r="5"/><circle cx="480" cy="470" r="7"/>
-    <circle cx="300" cy="80" r="6"/><circle cx="70" cy="300" r="4"/>
-    <circle cx="535" cy="295" r="5"/>
-  </g>
-  <path d="M300 410 C300 410 170 325 170 230 C170 175 215 140 260 140 C282 140 295 152 300 165 C305 152 318 140 340 140 C385 140 430 175 430 230 C430 325 300 410 300 410 Z" fill="#ffd97d" stroke="#fff" stroke-width="8"/>
-  <text x="300" y="285" font-family="Georgia,serif" font-size="68" font-weight="bold" fill="#591145" text-anchor="middle">✦</text>
-  <text x="300" y="510" font-family="Georgia,serif" font-size="44" font-weight="bold" fill="#fff8e7" text-anchor="middle">Happy Birthday</text>
-  <text x="300" y="555" font-family="sans-serif" font-size="22" letter-spacing="4" fill="#ffd97d" text-anchor="middle">REFERENCE IMAGE</text>
-</svg>
-`);
+
 
 const CONFIG = {
   name1: "Madhu",
