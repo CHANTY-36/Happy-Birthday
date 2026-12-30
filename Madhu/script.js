@@ -42,7 +42,7 @@ const CONFIG = {
     "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/1.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/2.jpg",
     "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/3.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/4.jpg",
     "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/5.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/6.jpg",
-    "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/7.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/8.jpg.jpg"
+    "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/7.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/8.jpg"
   ],
   memoryCaptions: [
     "A little moment worth keeping.", "Some memories never fade.",
