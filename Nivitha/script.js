@@ -33,16 +33,16 @@ const REFERENCE_PUZZLE_IMAGE = "data:image/svg+xml;charset=utf-8," + encodeURICo
 `);
 
 const CONFIG = {
-  name1: "Chanty",
-  name2: "Buddy",
+  name1: "Nivi",
+  name2: "Nivitha",
   startingNameForScramble: "name2",
-  puzzlePhoto: REFERENCE_PUZZLE_IMAGE, // replace with "assets/photos/puzzle.jpg" when ready
+  puzzlePhoto: REFERENCE_PUZZLE_IMAGE, // replace with "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/p.jpg" when ready
   audioFile: "assets/audio/journey.mp3",
   memoryPhotos: [
-    "assets/photos/memory-1.jpg", "assets/photos/memory-2.jpg",
-    "assets/photos/memory-3.jpg", "assets/photos/memory-4.jpg",
-    "assets/photos/memory-5.jpg", "assets/photos/memory-6.jpg",
-    "assets/photos/memory-7.jpg", "assets/photos/memory-8.jpg"
+    "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/1.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/2.jpg",
+    "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/3.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/4.jpg",
+    "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/5.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/6.jpg",
+    "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/7.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/8.jpg.jpg"
   ],
   memoryCaptions: [
     "A little moment worth keeping.", "Some memories never fade.",
@@ -50,14 +50,23 @@ const CONFIG = {
     "The little things become the biggest memories.", "A moment frozen in time.",
     "Keep collecting reasons to smile.", "And this is only one part of your story."
   ],
-  finalPhotos: ["assets/photos/final-left.jpg", "assets/photos/final-main.jpg", "assets/photos/final-right.jpg"],
+  finalPhotos: ["https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/2.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/10.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/9.jpg"],
   personalQuestions: [
-    { icon: "💗", question: "Which little thing makes Chanty happiest?", options: ["A thoughtful surprise", "A rainy Monday", "Losing a favourite thing", "A long queue"], answer: "A thoughtful surprise", hint: "Think of something that brings a smile." },
-    { icon: "🎁", question: "Which word best describes Chanty?", options: ["One of a kind", "Ordinary", "Always sleepy", "A mystery forever"], answer: "One of a kind", hint: "Choose the most special description." }
+    { icon: "💗", question: "Which little thing makes Nivitha happiest?", options: ["A thoughtful surprise", "A rainy Monday", "Surrounded by me", "None of the above"], answer: "A thoughtful surprise", hint: "Think of something that brings a smile." },
+    { icon: "🎁", question: "Which word best describes Nivi?", options: ["One of a kind", "Ordinary", "Always sleepy", "A mystery forever"], answer: "One of a kind", hint: "Choose the most special description." }
   ],
   royalMessage: [
     "Dear {name2},",
-    "Today, the stars seem to shine a little brighter because this day belongs to you.",    
+    "Today, the stars seem to shine a little brighter because this day belongs to you.",  
+     "May your days be filled with laughter that comes from the heart.",
+    "May every dream you hold find its own beautiful way to bloom.",
+    "Never forget how much happiness your presence can bring.",
+    "May courage walk beside you whenever a new road begins.",
+    "May kind people, warm memories and unexpected joys find you often.",
+    "Keep your beautiful spirit, your hopes and your wonderful smile.",
+    "You deserve moments that make you pause and say, ‘This is happiness.’",
+    "May the year ahead open doors to everything you have been wishing for.",
+    "And whenever life feels ordinary, remember that you are someone's extraordinary.",
     "With love, warm wishes and a little magic — Happy Birthday, {name1}! ❤️"
   ],
   typingSpeed: 34,
@@ -498,11 +507,11 @@ function placePuzzle(tile, cell) {
 
 // CHAPTER 04 — Five elements -> Earth-style revolution into black hole -> 2-tap Gift Box
 const ingredientData = [
-  { emoji: "❤️", name: "Love", quote: "Life becomes beautiful when surrounded by love." },
-  { emoji: "😂", name: "Happiness", quote: "Never stop smiling; your smile makes the world brighter." },
+  { emoji: "❤️", name: "Love", quote: "Life becomes beautiful when surrounded by my love🫣." },
+  { emoji: "😂", name: "Happiness", quote: "Never stop smiling; your smile makes the world brighter😉." },
   { emoji: "🌟", name: "Dreams", quote: "Dream big, because your future is waiting." },
   { emoji: "🎁", name: "Surprises", quote: "The best moments are often unexpected." },
-  { emoji: "✨", name: "Magic", quote: "You make ordinary moments feel magical." }
+  { emoji: "✨", name: "Magic", quote: "You know Nivi, You make ordinary moments feel magical." }
 ];
 
 function showIngredient() {
