@@ -36,7 +36,7 @@ const CONFIG = {
   name1: "Madhu",
   name2: "Madhu",
   startingNameForScramble: "name2",
-  puzzlePhoto: REFERENCE_PUZZLE_IMAGE, // replace with "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/p.jpg" when ready
+  puzzlePhoto:"https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/p.jpg" when ready
   audioFile: "assets/audio/journey.mp3",
   memoryPhotos: [
     "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/1.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/2.jpg",
