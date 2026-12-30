@@ -507,11 +507,11 @@ function placePuzzle(tile, cell) {
 
 // CHAPTER 04 — Five elements -> Earth-style revolution into black hole -> 2-tap Gift Box
 const ingredientData = [
-  { emoji: "❤️", name: "Love", quote: "Life becomes beautiful when surrounded by my love🫣." },
+  { emoji: "❤️", name: "Love", quote: "Life becomes beautiful when surrounded by us🫣." },
   { emoji: "😂", name: "Happiness", quote: "Never stop smiling; your smile makes the world brighter😉." },
   { emoji: "🌟", name: "Dreams", quote: "Dream big, because your future is waiting." },
   { emoji: "🎁", name: "Surprises", quote: "The best moments are often unexpected." },
-  { emoji: "✨", name: "Magic", quote: "You know Nivi, You make ordinary moments feel magical." }
+  { emoji: "✨", name: "Magic", quote: "You know Madhu, You make ordinary moments feel magical." }
 ];
 
 function showIngredient() {
