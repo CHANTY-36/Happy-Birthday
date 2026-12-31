@@ -1049,7 +1049,7 @@ p { line-height: 1.4; margin: 0; }
 }
 .royal-guard small { font-size: 0.52rem; letter-spacing: 0.12em; }
 .guard-left { left: 2%; }
-.guard-right { right: 2%; transform: scaleX(-1); }
+.guard-right { right: 2%; }
 @keyframes guardEnter { to { opacity: 1; } }
 
 .palace-doors {
