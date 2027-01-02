@@ -23,8 +23,8 @@ const CONFIG = {
   ],
   finalPhotos: ["https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/2.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/10.jpg", "https://raw.githubusercontent.com/CHANTY-36/Testing/refs/heads/main/Images/9.jpg"],
   personalQuestions: [
-    { icon: "💗", question: "Which little thing makes Nivitha happiest?", options: ["A thoughtful surprise", "A rainy Monday", "Surrounded by me", "None of the above"], answer: "A thoughtful surprise", hint: "Think of something that brings a smile." },
-    { icon: "🎁", question: "Which word best describes Nivi?", options: ["One of a kind", "Ordinary", "Always sleepy", "A mystery forever"], answer: "One of a kind", hint: "Choose the most special description." }
+    { icon: "💗", question: "Which little thing makes {name2} happiest?", options: ["A thoughtful surprise", "A rainy Monday", "Surrounded by me", "None of the above"], answer: "A thoughtful surprise", hint: "Think of something that brings a smile." },
+    { icon: "🎁", question: "Which word best describes {nmae1}?", options: ["One of a kind", "Ordinary", "Always sleepy", "A mystery forever"], answer: "One of a kind", hint: "Choose the most special description." }
   ],
   royalMessage: [
     "Dear {name2},",
@@ -46,7 +46,7 @@ const CONFIG = {
 
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
-const displayName = key => (CONFIG[key] || CONFIG.name2 || CONFIG.name1 || "Chanty").trim();
+const displayName = key => (CONFIG[key] || CONFIG.name2 || CONFIG.name1 || "Nivitha").trim();
 
 let currentChapter = 0;
 let selectedTheme = "rose";
