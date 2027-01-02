@@ -1431,10 +1431,10 @@ p { line-height: 1.4; margin: 0; }
   .photo-triptych { width: 92vw; height: min(39dvh, 290px); }
   .viewer-count {
   position: fixed;
-  bottom: 8px;
-  right: 14px;
-  z-index: 40;
-  font-size: 0.72rem;
+  bottom: 5px;
+  left: 14px;
+  z-index: 20;
+  font-size: 0.22rem;
   font-family: var(--font-head);
   color: var(--muted, #b8b0d8);
   opacity: 0.75;
