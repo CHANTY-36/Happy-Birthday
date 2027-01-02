@@ -238,6 +238,50 @@ $$("[data-theme-choice]").forEach(btn => btn.addEventListener("click", () => {
 }));
 
 // CHAPTER 02 — Direct drag-and-follow letters (cursor & touch follow seamlessly)
+function fitChapter2NameSlots() {
+  const containers = ["#chapter-2 .name-slots", "#chapter-2 .letter-bank"];
+  const maxWidth = window.innerWidth * 0.95;
+
+  containers.forEach((selector) => {
+    const el = $(selector);
+    if (!el) return;
+
+    el.style.transform = "scale(1)";
+    el.style.width = "max-content";
+    el.style.maxWidth = "none";
+
+    const neededWidth = el.scrollWidth;
+    el.style.width = "95vw";
+    el.style.maxWidth = "95vw";
+
+    if (neededWidth > maxWidth) {
+      const ratio = maxWidth / neededWidth;
+      el.style.transform = `scale(${ratio.toFixed(3)})`;
+    } else {
+      el.style.transform = "scale(1)";
+    }
+  });
+}
+
+window.addEventListener("resize", () => {
+  if ($("#chapter-2")?.classList.contains("active")) {
+    fitChapter2NameSlots();
+  }
+});
+(() => {
+  const ch2 = $("#chapter-2");
+  if (!ch2) return;
+
+  new MutationObserver(() => {
+    requestAnimationFrame(fitChapter2NameSlots);
+  }).observe(ch2, {
+    attributes: true,
+    childList: true,
+    subtree: true,
+    attributeFilter: ["class"]
+  });
+})();
+     
 function setupNameGame() {
   const letters = [...displayName(CONFIG.startingNameForScramble).toUpperCase()];
   nameSlots = Array(letters.length).fill("");
