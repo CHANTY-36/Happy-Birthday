@@ -350,12 +350,12 @@ p { line-height: 1.4; margin: 0; }
 }
 
 .letter-slot {
-  width: clamp(48px, 7.2vw, 76px);
+  width: clamp(40px, 6.8vw, 70px);
   height: clamp(54px, 8vw, 84px);
-  border-radius: 15px;
+  border-radius: 13px;
   display: grid;
   place-items: center;
-  font-size: clamp(1.65rem, 3.6vw, 2.6rem);
+  font-size: clamp(1.45rem, 3.3vw, 2.4rem);
   font-weight: 800;
   border: 2.5px dashed var(--accent2);
   background: rgba(255, 255, 255, 0.13);
