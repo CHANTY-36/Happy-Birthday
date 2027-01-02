@@ -388,24 +388,35 @@ p { line-height: 1.4; margin: 0; }
   overflow: visible;
 }
 
-.letter-tile {
-  position: absolute;
-  width: clamp(22px, 2.7vw, 28px);
-  height: clamp(22px, 2.7vw, 28px);
-  border-radius: 6px;
-  border: 1px solid rgba(255, 255, 255, 0.55);
+#chapter-2 .name-slots,
+#chapter-2 .letter-bank {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(4px, 1.2vw, 8px);
+  width: 95vw;
+  max-width: 95vw;
+  margin: 10px auto;
+  box-sizing: border-box;
+  transform-origin: center center;
+}
+
+#chapter-2 .name-slot,
+#chapter-2 .letter-tile {
+  flex: 0 1 auto;
+  min-width: 0;
+  width: clamp(24px, 7.2vw, 44px);
+  height: clamp(32px, 8.5vw, 50px);
+  border-radius: 10px;
   display: grid;
   place-items: center;
-  font-size: clamp(0.72rem, 1.2vw, 0.88rem);
-  font-weight: 800;
-  background: linear-gradient(145deg, #fff, var(--accent));
-  color: #240c25;
-  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
-  touch-action: none;
-  user-select: none;
-  cursor: grab;
-  z-index: 5;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(0.85rem, 3.2vw, 1.25rem);
+  box-sizing: border-box;
 }
+
 
 .scattered-bank.done {
   opacity: 0;
