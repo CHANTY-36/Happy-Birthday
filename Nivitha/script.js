@@ -834,3 +834,25 @@ function startFireworks() {
 }
 
 updateNameTokens();
+(() => {
+  const numEl = $("#viewerCountNum");
+  if (!numEl) return;
+
+  const namespace = "chanty-36-github-io";
+  const key = "count-views";
+
+  fetch(`https://api.countapi.xyz/hit/${namespace}/${key}`)
+    .then((res) => res.json())
+    .then((data) => {
+      if (data && typeof data.value === "number") {
+        numEl.textContent = data.value.toLocaleString();
+      }
+    })
+    .catch(() => {
+      // Fallback: local per-browser counter if the API is unreachable or blocked
+      const localKey = "local_view_count";
+      const count = (parseInt(localStorage.getItem(localKey) || "0", 10) || 0) + 1;
+      localStorage.setItem(localKey, String(count));
+      numEl.textContent = count.toLocaleString();
+    });
+})();
