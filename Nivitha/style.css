@@ -1429,3 +1429,16 @@ p { line-height: 1.4; margin: 0; }
   .royal-scroll { max-height: 70dvh; padding: 12px 14px; }
   .royal-message { max-height: 44dvh; }
   .photo-triptych { width: 92vw; height: min(39dvh, 290px); }
+  .viewer-count {
+  position: fixed;
+  bottom: 8px;
+  right: 14px;
+  z-index: 40;
+  font-size: 0.72rem;
+  font-family: var(--font-head);
+  color: var(--muted, #b8b0d8);
+  opacity: 0.75;
+  pointer-events: none;
+  letter-spacing: 0.03em;
+  }
+  
